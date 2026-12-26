@@ -1,0 +1,120 @@
+Horizontal None Top plain: 12 at 0, 26 at 0, 9 at 0
+Horizontal None Center plain: 12 at 39.5, 26 at 32.5, 9 at 41
+Horizontal None Bottom plain: 12 at 79, 26 at 65, 9 at 82
+Horizontal Fill Top plain: 91 at 0, 91 at 0, 91 at 0
+Horizontal Fill Center plain: 91 at 0, 91 at 0, 91 at 0
+Horizontal Fill Bottom plain: 91 at 0, 91 at 0, 91 at 0
+Horizontal SpaceBetween Top plain: 12 at 0, 26 at 0, 9 at 0
+Horizontal SpaceBetween Center plain: 12 at 7, 26 at 0, 9 at 8.5
+Horizontal SpaceBetween Bottom plain: 12 at 14, 26 at 0, 9 at 17
+Horizontal SpaceAround Top plain: 12 at 32.5, 26 at 32.5, 9 at 32.5
+Horizontal SpaceAround Center plain: 12 at 39.5, 26 at 32.5, 9 at 41
+Horizontal SpaceAround Bottom plain: 12 at 46.5, 26 at 32.5, 9 at 49.5
+Horizontal SpaceEvenly Top plain: 12 at 32.5, 26 at 32.5, 9 at 32.5
+Horizontal SpaceEvenly Center plain: 12 at 39.5, 26 at 32.5, 9 at 41
+Horizontal SpaceEvenly Bottom plain: 12 at 46.5, 26 at 32.5, 9 at 49.5
+Horizontal None Top wraps: 12 at 0, 26 at 0, 9 at 0, 17 at 29
+Horizontal None Center wraps: 12 at 29.5, 26 at 22.5, 9 at 31, 17 at 51.5
+Horizontal None Bottom wraps: 12 at 59, 26 at 45, 9 at 62, 17 at 74
+Horizontal Fill Top wraps: 48.5 at 0, 48.5 at 0, 48.5 at 0, 39.5 at 51.5
+Horizontal Fill Center wraps: 48.5 at 0, 48.5 at 0, 48.5 at 0, 39.5 at 51.5
+Horizontal Fill Bottom wraps: 48.5 at 0, 48.5 at 0, 48.5 at 0, 39.5 at 51.5
+Horizontal SpaceBetween Top wraps: 12 at 0, 26 at 0, 9 at 0, 17 at 74
+Horizontal SpaceBetween Center wraps: 12 at 7, 26 at 0, 9 at 8.5, 17 at 74
+Horizontal SpaceBetween Bottom wraps: 12 at 14, 26 at 0, 9 at 17, 17 at 74
+Horizontal SpaceAround Top wraps: 12 at 12, 26 at 12, 9 at 12, 17 at 62
+Horizontal SpaceAround Center wraps: 12 at 19, 26 at 12, 9 at 20.5, 17 at 62
+Horizontal SpaceAround Bottom wraps: 12 at 26, 26 at 12, 9 at 29, 17 at 62
+Horizontal SpaceEvenly Top wraps: 12 at 16, 26 at 16, 9 at 16, 17 at 58
+Horizontal SpaceEvenly Center wraps: 12 at 23, 26 at 16, 9 at 24.5, 17 at 58
+Horizontal SpaceEvenly Bottom wraps: 12 at 30, 26 at 16, 9 at 33, 17 at 58
+Horizontal None Top item: 12 at 0, 26 at 0, 9 at 0
+Horizontal None Center item: 12 at 39.5, 26 at 32.5, 9 at 41
+Horizontal None Bottom item: 12 at 79, 26 at 65, 9 at 82
+Horizontal Fill Top item: 91 at 0, 91 at 0, 91 at 0
+Horizontal Fill Center item: 91 at 0, 91 at 0, 91 at 0
+Horizontal Fill Bottom item: 91 at 0, 91 at 0, 91 at 0
+Horizontal SpaceBetween Top item: 12 at 0, 26 at 0, 9 at 0
+Horizontal SpaceBetween Center item: 12 at 7, 26 at 0, 9 at 8.5
+Horizontal SpaceBetween Bottom item: 12 at 14, 26 at 0, 9 at 17
+Horizontal SpaceAround Top item: 12 at 32.5, 26 at 32.5, 9 at 32.5
+Horizontal SpaceAround Center item: 12 at 39.5, 26 at 32.5, 9 at 41
+Horizontal SpaceAround Bottom item: 12 at 46.5, 26 at 32.5, 9 at 49.5
+Horizontal SpaceEvenly Top item: 12 at 32.5, 26 at 32.5, 9 at 32.5
+Horizontal SpaceEvenly Center item: 12 at 39.5, 26 at 32.5, 9 at 41
+Horizontal SpaceEvenly Bottom item: 12 at 46.5, 26 at 32.5, 9 at 49.5
+Horizontal None Top stretch: 26 at 0, 26 at 0, 26 at 0
+Horizontal None Center stretch: 26 at 32.5, 26 at 32.5, 26 at 32.5
+Horizontal None Bottom stretch: 26 at 65, 26 at 65, 26 at 65
+Horizontal Fill Top stretch: 91 at 0, 91 at 0, 91 at 0
+Horizontal Fill Center stretch: 91 at 0, 91 at 0, 91 at 0
+Horizontal Fill Bottom stretch: 91 at 0, 91 at 0, 91 at 0
+Horizontal SpaceBetween Top stretch: 26 at 0, 26 at 0, 26 at 0
+Horizontal SpaceBetween Center stretch: 26 at 0, 26 at 0, 26 at 0
+Horizontal SpaceBetween Bottom stretch: 26 at 0, 26 at 0, 26 at 0
+Horizontal SpaceAround Top stretch: 26 at 32.5, 26 at 32.5, 26 at 32.5
+Horizontal SpaceAround Center stretch: 26 at 32.5, 26 at 32.5, 26 at 32.5
+Horizontal SpaceAround Bottom stretch: 26 at 32.5, 26 at 32.5, 26 at 32.5
+Horizontal SpaceEvenly Top stretch: 26 at 32.5, 26 at 32.5, 26 at 32.5
+Horizontal SpaceEvenly Center stretch: 26 at 32.5, 26 at 32.5, 26 at 32.5
+Horizontal SpaceEvenly Bottom stretch: 26 at 32.5, 26 at 32.5, 26 at 32.5
+Vertical None Left plain: 12 at 0, 26 at 0, 9 at 0
+Vertical None Center plain: 12 at 39.5, 26 at 32.5, 9 at 41
+Vertical None Right plain: 12 at 79, 26 at 65, 9 at 82
+Vertical Fill Left plain: 91 at 0, 91 at 0, 91 at 0
+Vertical Fill Center plain: 91 at 0, 91 at 0, 91 at 0
+Vertical Fill Right plain: 91 at 0, 91 at 0, 91 at 0
+Vertical SpaceBetween Left plain: 12 at 0, 26 at 0, 9 at 0
+Vertical SpaceBetween Center plain: 12 at 7, 26 at 0, 9 at 8.5
+Vertical SpaceBetween Right plain: 12 at 14, 26 at 0, 9 at 17
+Vertical SpaceAround Left plain: 12 at 32.5, 26 at 32.5, 9 at 32.5
+Vertical SpaceAround Center plain: 12 at 39.5, 26 at 32.5, 9 at 41
+Vertical SpaceAround Right plain: 12 at 46.5, 26 at 32.5, 9 at 49.5
+Vertical SpaceEvenly Left plain: 12 at 32.5, 26 at 32.5, 9 at 32.5
+Vertical SpaceEvenly Center plain: 12 at 39.5, 26 at 32.5, 9 at 41
+Vertical SpaceEvenly Right plain: 12 at 46.5, 26 at 32.5, 9 at 49.5
+Vertical None Left wraps: 12 at 0, 26 at 0, 9 at 0, 17 at 29
+Vertical None Center wraps: 12 at 29.5, 26 at 22.5, 9 at 31, 17 at 51.5
+Vertical None Right wraps: 12 at 59, 26 at 45, 9 at 62, 17 at 74
+Vertical Fill Left wraps: 48.5 at 0, 48.5 at 0, 48.5 at 0, 39.5 at 51.5
+Vertical Fill Center wraps: 48.5 at 0, 48.5 at 0, 48.5 at 0, 39.5 at 51.5
+Vertical Fill Right wraps: 48.5 at 0, 48.5 at 0, 48.5 at 0, 39.5 at 51.5
+Vertical SpaceBetween Left wraps: 12 at 0, 26 at 0, 9 at 0, 17 at 74
+Vertical SpaceBetween Center wraps: 12 at 7, 26 at 0, 9 at 8.5, 17 at 74
+Vertical SpaceBetween Right wraps: 12 at 14, 26 at 0, 9 at 17, 17 at 74
+Vertical SpaceAround Left wraps: 12 at 12, 26 at 12, 9 at 12, 17 at 62
+Vertical SpaceAround Center wraps: 12 at 19, 26 at 12, 9 at 20.5, 17 at 62
+Vertical SpaceAround Right wraps: 12 at 26, 26 at 12, 9 at 29, 17 at 62
+Vertical SpaceEvenly Left wraps: 12 at 16, 26 at 16, 9 at 16, 17 at 58
+Vertical SpaceEvenly Center wraps: 12 at 23, 26 at 16, 9 at 24.5, 17 at 58
+Vertical SpaceEvenly Right wraps: 12 at 30, 26 at 16, 9 at 33, 17 at 58
+Vertical None Left item: 12 at 0, 26 at 0, 9 at 0
+Vertical None Center item: 12 at 39.5, 26 at 32.5, 9 at 41
+Vertical None Right item: 12 at 79, 26 at 65, 9 at 82
+Vertical Fill Left item: 91 at 0, 91 at 0, 91 at 0
+Vertical Fill Center item: 91 at 0, 91 at 0, 91 at 0
+Vertical Fill Right item: 91 at 0, 91 at 0, 91 at 0
+Vertical SpaceBetween Left item: 12 at 0, 26 at 0, 9 at 0
+Vertical SpaceBetween Center item: 12 at 7, 26 at 0, 9 at 8.5
+Vertical SpaceBetween Right item: 12 at 14, 26 at 0, 9 at 17
+Vertical SpaceAround Left item: 12 at 32.5, 26 at 32.5, 9 at 32.5
+Vertical SpaceAround Center item: 12 at 39.5, 26 at 32.5, 9 at 41
+Vertical SpaceAround Right item: 12 at 46.5, 26 at 32.5, 9 at 49.5
+Vertical SpaceEvenly Left item: 12 at 32.5, 26 at 32.5, 9 at 32.5
+Vertical SpaceEvenly Center item: 12 at 39.5, 26 at 32.5, 9 at 41
+Vertical SpaceEvenly Right item: 12 at 46.5, 26 at 32.5, 9 at 49.5
+Vertical None Left stretch: 26 at 0, 26 at 0, 26 at 0
+Vertical None Center stretch: 26 at 32.5, 26 at 32.5, 26 at 32.5
+Vertical None Right stretch: 26 at 65, 26 at 65, 26 at 65
+Vertical Fill Left stretch: 91 at 0, 91 at 0, 91 at 0
+Vertical Fill Center stretch: 91 at 0, 91 at 0, 91 at 0
+Vertical Fill Right stretch: 91 at 0, 91 at 0, 91 at 0
+Vertical SpaceBetween Left stretch: 26 at 0, 26 at 0, 26 at 0
+Vertical SpaceBetween Center stretch: 26 at 0, 26 at 0, 26 at 0
+Vertical SpaceBetween Right stretch: 26 at 0, 26 at 0, 26 at 0
+Vertical SpaceAround Left stretch: 26 at 32.5, 26 at 32.5, 26 at 32.5
+Vertical SpaceAround Center stretch: 26 at 32.5, 26 at 32.5, 26 at 32.5
+Vertical SpaceAround Right stretch: 26 at 32.5, 26 at 32.5, 26 at 32.5
+Vertical SpaceEvenly Left stretch: 26 at 32.5, 26 at 32.5, 26 at 32.5
+Vertical SpaceEvenly Center stretch: 26 at 32.5, 26 at 32.5, 26 at 32.5
+Vertical SpaceEvenly Right stretch: 26 at 32.5, 26 at 32.5, 26 at 32.5
